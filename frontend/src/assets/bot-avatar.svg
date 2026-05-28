@@ -1,0 +1,42 @@
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="botBg" x1="14" y1="10" x2="66" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F8F3"/>
+      <stop offset="1" stop-color="#DDEBFF"/>
+    </linearGradient>
+    <linearGradient id="botShell" x1="25" y1="18" x2="55" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F80ED"/>
+      <stop offset="1" stop-color="#1DBFA3"/>
+    </linearGradient>
+    <filter id="botShadow" x="4" y="4" width="72" height="72" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#7AA7E8" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#botShadow)">
+    <rect x="8" y="8" width="64" height="64" rx="20" fill="url(#botBg)"/>
+  </g>
+
+  <!-- antenna -->
+  <path d="M40 20V16" stroke="#31B89F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M40 15C40 12.7909 41.7909 11 44 11C45.8577 11 47.4196 12.2627 47.874 13.9712C47.9682 14.3256 47.5838 14.5992 47.2654 14.4194C46.5622 14.0222 45.7498 13.7955 44.8847 13.7955C42.9621 13.7955 41.3618 14.9155 40.5728 16.5357C40.4126 16.8646 40 16.7359 40 16.3701V15Z" fill="#31B89F"/>
+
+  <!-- head -->
+  <rect x="22" y="22" width="36" height="28" rx="14" fill="url(#botShell)"/>
+  <rect x="24.5" y="24.5" width="31" height="23" rx="11.5" stroke="white" stroke-opacity="0.2"/>
+
+  <!-- face -->
+  <rect x="29" y="31" width="8" height="8" rx="4" fill="white"/>
+  <rect x="43" y="31" width="8" height="8" rx="4" fill="white"/>
+  <circle cx="32.5" cy="35" r="1.5" fill="#2C4A72"/>
+  <circle cx="46.5" cy="35" r="1.5" fill="#2C4A72"/>
+  <path d="M33 42C34.8 44.1 37.1 45 40 45C42.9 45 45.2 44.1 47 42" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- body -->
+  <path d="M26 55C26 50.5817 29.5817 47 34 47H46C50.4183 47 54 50.5817 54 55V57C54 58.1046 53.1046 59 52 59H28C26.8954 59 26 58.1046 26 57V55Z" fill="#204A78"/>
+  <rect x="30" y="51" width="20" height="3.6" rx="1.8" fill="#8EDFD0"/>
+
+  <!-- cheeks / warmth -->
+  <circle cx="27.5" cy="41.5" r="2" fill="#FFD7DE" fill-opacity="0.75"/>
+  <circle cx="52.5" cy="41.5" r="2" fill="#FFD7DE" fill-opacity="0.75"/>
+</svg>

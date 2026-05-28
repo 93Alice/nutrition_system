@@ -1,0 +1,24 @@
+# Python 虛擬環境
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# 環境變數與機敏資訊
+.env
+
+# 爬蟲下載的暫存檔案
+downloads/*.xlsx
+downloads/*.xls
+
+# 資料庫相關
+*.db
+*.sqlite3
+
+# IDE 相關
+.vscode/
+.idea/
+
+# 作業系統垃圾檔案
+.DS_Store
+Thumbs.db
