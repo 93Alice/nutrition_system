@@ -6,7 +6,7 @@
 
 > ⚠️ Demo 需本機啟動，請參考下方快速啟動說明。
 
-🔗 **[點此體驗 Demo](https://adsl-hide-glucose-beyond.trycloudflare.com)**
+🔗 **[點此體驗 Demo](https://sleeps-yearly-commercial-profiles.trycloudflare.com)**
 
 > 若頁面載入較慢，請稍候
 
